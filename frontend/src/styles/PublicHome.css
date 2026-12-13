@@ -1,0 +1,260 @@
+
+.public-home {
+    width: 100%;
+    min-height: 100vh;
+    background: #ffffff;
+    color: #222;
+}
+
+/* Header */
+.site-header {
+    width: 100%;
+    background: #20232a;
+    padding: 20px 6%;
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover {
+    color: #61a5fa;
+}
+
+/* Hero */
+.hero-section {
+    width: 100%;
+    padding: 100px 20px;
+    text-align: center;
+    background: #f1f5f9;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    margin-bottom: 18px;
+}
+
+.hero-section p {
+    font-size: 19px;
+    color: #666;
+}
+
+/* Content Sections */
+.content-section {
+    width: 100%;
+    padding: 60px 6%;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* Cards */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.content-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease;
+}
+
+.content-card:hover {
+    transform: translateY(-5px);
+}
+
+.content-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 24px;
+}
+
+.card-content h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.read-button {
+    display: inline-block;
+    padding: 11px 20px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.read-button:hover {
+    background: #1d4ed8;
+}
+
+/* Empty and Loading Messages */
+.empty-message {
+    color: #777;
+    font-size: 16px;
+}
+
+/* Footer */
+.site-footer {
+    width: 100%;
+    padding: 25px 15px;
+    background: #20232a;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .content-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-section h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .content-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-section {
+        padding: 70px 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .content-section {
+        padding: 40px 5%;
+    }
+}
+
+/* Public Form Styling */
+
+.public-form-container {
+    margin: 40px 0;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+}
+
+.public-form-container h2 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.public-form-container > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.public-form-field {
+    margin-bottom: 22px;
+}
+
+.public-form-field > label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.public-form-field input:not([type="checkbox"]):not([type="radio"]),
+.public-form-field textarea,
+.public-form-field select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.public-form-field input:focus,
+.public-form-field textarea:focus,
+.public-form-field select:focus {
+    border-color: #2563eb;
+}
+
+.public-form-field textarea {
+    resize: vertical;
+}
+
+.public-form-field input[type="checkbox"],
+.public-form-field input[type="radio"] {
+    margin-right: 8px;
+}
+
+.public-form-field div label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 400;
+}
+
+.public-form-container button[type="submit"] {
+    border: none;
+    cursor: pointer;
+    padding: 12px 25px;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    .public-form-container {
+        padding: 18px;
+    }
+
+    .public-form-container h2 {
+        font-size: 23px;
+    }
+}

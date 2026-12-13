@@ -1,0 +1,149 @@
+
+/* Settings Main Content */
+.settings-content {
+    flex: 1;
+    min-width: 0;
+    width: 100%;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* Settings Header */
+.settings-header {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.settings-header h1 {
+    font-size: 28px;
+    color: #222;
+    margin: 0 0 8px;
+}
+
+.settings-header p {
+    color: #777;
+    margin: 0;
+}
+
+/* Success / Error Message */
+.settings-message {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    background: #e8f2ff;
+    color: #245b91;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+/* Settings Card */
+.settings-card {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 30px;
+    background: #fff;
+    border-radius: 8px;
+    box-sizing: border-box;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.settings-card h2 {
+    font-size: 20px;
+    color: #333;
+    margin: 0 0 25px;
+}
+
+/* Settings Form */
+.settings-card form {
+    width: 100%;
+}
+
+.settings-form-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+    margin-bottom: 22px;
+}
+
+.settings-form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+}
+
+.settings-form-group input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.settings-form-group input:focus {
+    border-color: #2878d0;
+}
+
+/* Save Button */
+.save-settings-btn {
+    background: #2878d0;
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.save-settings-btn:hover {
+    background: #1d65b5;
+}
+
+.save-settings-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+    .settings-content {
+        padding: 25px;
+    }
+
+    .settings-card {
+        padding: 25px;
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .settings-content {
+        padding: 20px;
+    }
+
+    .settings-card {
+        padding: 20px;
+    }
+
+    .settings-header h1 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .settings-content {
+        padding: 15px;
+    }
+
+    .settings-card {
+        padding: 16px;
+    }
+
+    .save-settings-btn {
+        width: 100%;
+    }
+}
